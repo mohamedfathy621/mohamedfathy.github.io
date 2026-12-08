@@ -30,6 +30,24 @@ function ProjectSection() {
         Stripe, webhook-driven email workflows, and transactional HTML/CSS
         templates. Used by 100+ users daily.
       </h1>
+      <div className="flex flex-row items-center mb-3">
+        <h1 className="text-base md:text-xl font-semibold ">
+          Hotel management portal
+        </h1>
+        <a
+          href="https://mohamedfathy621.github.io/hotel-landing-mui/"
+          className="ml-auto underline text-sm md:text-lg cursor-pointer font-semibold "
+        >
+          view
+        </a>
+      </div>
+
+      <h1 className="text-sm md:text-base font-normal mb-8">
+        Used agentic AI specifically claude code to generate a compelete hotel
+        management portal using backend architcure blue prints to generate the
+        back end completly , a front end react compoenet tepmlate to generate
+        the front end in my specific style and design chocies ,
+      </h1>
     </div>
   );
 }
