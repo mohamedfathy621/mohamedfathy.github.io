@@ -48,6 +48,29 @@ function ProjectSection() {
         back end completly , a front end react compoenet tepmlate to generate
         the front end in my specific style and design chocies ,
       </h1>
+      <div className="flex flex-row items-center mb-3">
+        <h1 className="text-base md:text-xl font-semibold ">
+          GEN AI coding assistant dashboard
+        </h1>
+        <a
+          href="https://github.com/mohamedfathy621/ai-assistant-dashboard"
+          className="ml-auto underline text-sm md:text-lg cursor-pointer font-semibold "
+        >
+          view
+        </a>
+      </div>
+
+      <h1 className="text-sm md:text-base font-normal mb-8">
+        this project is an AI assistant dashboard where it streamlines GEN AI
+        spec driven development process and puts them all in one place ,
+        consider it a GUI for SPD skills where the agent generates benchmarks
+        and success metrics from your instructions and generate implementation
+        plans from those instructions also handles versioning and tagging to
+        avoid waterfall programming or "oneshotting" projects as it is in my
+        opinion still an engineering anti-pattern i intend to use it on several
+        side projects and publish benchmarks and how it helped me personally to
+        manage and organize my thoughts during coding
+      </h1>
     </div>
   );
 }
