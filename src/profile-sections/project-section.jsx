@@ -71,6 +71,24 @@ function ProjectSection() {
         side projects and publish benchmarks and how it helped me personally to
         manage and organize my thoughts during coding
       </h1>
+      <div className="flex flex-row items-center mb-3">
+        <h1 className="text-base md:text-xl font-semibold ">
+          Private streaming app platform
+        </h1>
+        <a
+          href="https://github.com/mohamedfathy621/educational-streaming-platform"
+          className="ml-auto underline text-sm md:text-lg cursor-pointer font-semibold "
+        >
+          view
+        </a>
+      </div>
+
+      <h1 className="text-sm md:text-base font-normal mb-8">
+        A private video platform for sharing vedios with private audience.
+        clients watch videos in an Android app, and the admin manages client
+        accounts and the video library from an admin app on their own phone.
+        Arabic and English are both supported.
+      </h1>
     </div>
   );
 }
