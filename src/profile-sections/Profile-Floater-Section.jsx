@@ -8,11 +8,11 @@ function ProfileFloaterSection({ children }) {
         FULL-STACK ENGINEER
       </p>
       <p className=" text-xs sm:text-base md:text-xl mb-2">
-        I design and build innovative , accurate and modern software solutions
-        for complex problems .
+        I design and build innovative, accurate and modern software solutions
+        for complex problems.
       </p>
       <p className="text-xs sm:text-base md:text-xl mb-12">
-        always learning always evolving .
+        Always learning, always evolving.
       </p>
 
       {children}
