@@ -6,8 +6,8 @@ function EducationSection() {
           2016 — 2021
         </h1>
         <h1 className="text-sm md:text-xl font-semibold mb-2">
-          Bachelor of computer engineering - Benha univirsity shoubra
-          engineering faculty
+          Bachelor of Computer Engineering - Benha University, Shoubra Faculty
+          of Engineering
         </h1>
       </div>
       <div className="flex flex-col md:flex-row gap-2">
@@ -15,7 +15,7 @@ function EducationSection() {
           2024
         </h1>
         <h1 className="text-sm md:text-xl font-semibold mb-2">
-          SQL mastery - 365 data science
+          SQL Mastery - 365 Data Science
         </h1>
       </div>
       <div className="flex flex-col md:flex-row gap-2">
@@ -23,7 +23,7 @@ function EducationSection() {
           2024
         </h1>
         <h1 className="text-sm md:text-xl font-semibold mb-2">
-          Python bootcamp - 365 data science
+          Python Bootcamp - 365 Data Science
         </h1>
       </div>
       <div className="flex flex-col md:flex-row gap-2">
@@ -31,7 +31,7 @@ function EducationSection() {
           2024
         </h1>
         <h1 className="text-sm md:text-xl font-semibold mb-2">
-          Git and Github - 365 data science
+          Git and GitHub - 365 Data Science
         </h1>
       </div>
       <div className="flex flex-col md:flex-row gap-2">
@@ -39,7 +39,7 @@ function EducationSection() {
           2026
         </h1>
         <h1 className="text-sm md:text-xl font-semibold mb-2">
-          HIPPA Training - PAAS National®
+          HIPAA Training - PAAS National®
         </h1>
       </div>
       <div className="flex flex-col md:flex-row gap-2">
