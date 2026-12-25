@@ -32,41 +32,41 @@ function TechStackSection() {
           Tailwind CSS
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          Bootstrab CSS
+          Bootstrap
         </div>
       </div>
       <h1 className="text-base md:text-xl font-semibold mb-2">BACK-END</h1>
 
       <div className="flex flex-wrap gap-2 mb-4">
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          DJANGO
+          Django
         </div>
 
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          FASTAPI
+          FastAPI
         </div>
 
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          NodeJS
+          Node.js
         </div>
 
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          express
+          Express
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          ASP .NET
+          ASP.NET
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          MYSQL
+          MySQL
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          POSTGRES SQL
+          PostgreSQL
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
           SQL
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          REDIS
+          Redis
         </div>
       </div>
       <h1 className="text-base md:text-xl font-semibold mb-2">DEVOPS</h1>
@@ -77,27 +77,27 @@ function TechStackSection() {
         </div>
 
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          TERRAFORM
+          Terraform
         </div>
 
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          GITHUB
+          GitHub
         </div>
 
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          GITHUB ACTIONS
+          GitHub Actions
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          DOCKER
+          Docker
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          KUBERNETES
+          Kubernetes
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          BASH SCRIPTING
+          Bash scripting
         </div>
         <div className="border rounded-2xl text-xs md:text-base px-1.5 py-0.5">
-          LAMDA FUNCTIONS
+          AWS Lambda
         </div>
       </div>
     </div>
