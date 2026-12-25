@@ -52,11 +52,11 @@ function ExperinceSection() {
 
         <div className="flex flex-col min-w-0 flex-1">
           <h1 className="text-base md:text-xl font-semibold mb-2">
-            Full-Stack Engineer - free lance
+            Full-Stack Engineer - Freelance
           </h1>
 
           <h1 className="text-sm md:text-base">
-            worked on mangment softwares for diffrenet clients
+            Worked on management software for different clients.
           </h1>
 
           <div className="flex flex-wrap gap-2 mt-4">
@@ -89,8 +89,8 @@ function ExperinceSection() {
           </h1>
 
           <h1 className="text-sm md:text-base">
-            Working on existing infrastruce and software and improving and
-            fixing underlying issues
+            Worked on existing infrastructure and software, improving it and
+            fixing underlying issues.
           </h1>
 
           <div className="flex flex-wrap gap-2 mt-4">
